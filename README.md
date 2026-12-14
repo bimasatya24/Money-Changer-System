@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Sistem Informasi Money Changer & Pemesanan Valas
 
 Aplikasi web untuk **PT Bina Sukses Valasindo** yang menampilkan informasi kurs valuta asing, menerima pemesanan valas secara online (pengambilan di kantor), dan mendukung operasional kasir serta back-office.
@@ -123,29 +122,29 @@ Setiap unggahan **mengganti seluruh kurs aktif** (tabel `uploads` dikosongkan le
 
 ### Halaman pelanggan
 
-![Beranda dengan kalkulator konversi valas, menu navigasi, dan pilihan bahasa ID/EN](docs/screenshots/beranda.png)
+![Beranda dengan kalkulator konversi valas, menu navigasi, dan pilihan bahasa ID/EN](public\images\Halaman Beranda.png)
 
-![Formulir registrasi akun pelanggan dengan kolom nama dan password](docs/screenshots/registrasi.png)
+![Formulir registrasi akun pelanggan dengan kolom nama dan password](public\images\Buat Akun.png)
 
-![Halaman login pelanggan](docs/screenshots/login.png)
+![Halaman login pelanggan](public\images\Masuk Akun.png)
 
-![Formulir data identitas KTP pelanggan yang tersimpan untuk pemesanan berikutnya](docs/screenshots/data-ktp.png)
+![Formulir data identitas KTP pelanggan yang tersimpan untuk pemesanan berikutnya](public\images\Data KTP.png)
 
-![Formulir pemesanan valas: jenis transaksi, mata uang, nominal, dan ringkasan pesanan](docs/screenshots/form-pemesanan.png)
+![Formulir pemesanan valas: jenis transaksi, mata uang, nominal, dan ringkasan pesanan](public\images\Mata Uang Pesanan.png)
 
-![Keranjang pesanan dengan fitur ubah jumlah dan hapus item](docs/screenshots/keranjang.png)
+![Keranjang pesanan dengan fitur ubah jumlah dan hapus item](public\images\Keranjang Pesanan.png)
 
-![Konfirmasi pesanan dengan kurs acuan, total rupiah, lokasi pengambilan, dan data pemesan](docs/screenshots/konfirmasi.png)
+![Konfirmasi pesanan dengan kurs acuan, total rupiah, lokasi pengambilan, dan data pemesan](public\images\Konfirmasi Pesanan.png)
 
-![Halaman pesanan berhasil dikirim beserta informasi pengambilan di kantor](docs/screenshots/pesanan-berhasil.png)
+![Halaman pesanan berhasil dikirim beserta informasi pengambilan di kantor](public\images\Pesanan Berhasil.png)
 
 ### Panel admin
 
-![Panel admin dengan fitur unggah file Excel kurs](docs/screenshots/admin-upload-kurs.png)
+![Panel admin dengan fitur unggah file Excel kurs](public\images\Upload Data Kurs.png)
 
-![Ringkasan jumlah pesanan serta filter status, pencarian, jenis valas, mata uang, dan tanggal](docs/screenshots/admin-ringkasan-pesanan.png)
+![Ringkasan jumlah pesanan serta filter status, pencarian, jenis valas, mata uang, dan tanggal](public\images\Data Pemesanan.png)
 
-![Daftar pesanan valas dengan status pengambilan, konfirmasi diambil, lihat detail, dan cetak bukti](docs/screenshots/admin-daftar-pesanan.png)
+![Daftar pesanan valas dengan status pengambilan, konfirmasi diambil, lihat detail, dan cetak bukti](public\images\Data Pemesanan.png)
 
 
 ## Pengembang
