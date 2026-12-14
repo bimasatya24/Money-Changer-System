@@ -122,29 +122,29 @@ Setiap unggahan **mengganti seluruh kurs aktif** (tabel `uploads` dikosongkan le
 
 ### Halaman pelanggan
 
-![Beranda dengan kalkulator konversi valas, menu navigasi, dan pilihan bahasa ID/EN](public\images\Halaman Beranda.png)
+![Beranda dengan kalkulator konversi valas, menu navigasi, dan pilihan bahasa ID/EN](public/images/Halaman Beranda.png)
 
-![Formulir registrasi akun pelanggan dengan kolom nama dan password](public\images\Buat Akun.png)
+![Formulir registrasi akun pelanggan dengan kolom nama dan password](public/images/Buat Akun.png)
 
-![Halaman login pelanggan](public\images\Masuk Akun.png)
+![Halaman login pelanggan](public/images/Masuk Akun.png)
 
-![Formulir data identitas KTP pelanggan yang tersimpan untuk pemesanan berikutnya](public\images\Data KTP.png)
+![Formulir data identitas KTP pelanggan yang tersimpan untuk pemesanan berikutnya](public/images/Data KTP.png)
 
-![Formulir pemesanan valas: jenis transaksi, mata uang, nominal, dan ringkasan pesanan](public\images\Mata Uang Pesanan.png)
+![Formulir pemesanan valas: jenis transaksi, mata uang, nominal, dan ringkasan pesanan](public/images/Mata Uang Pesanan.png)
 
-![Keranjang pesanan dengan fitur ubah jumlah dan hapus item](public\images\Keranjang Pesanan.png)
+![Keranjang pesanan dengan fitur ubah jumlah dan hapus item](public/images/Keranjang Pesanan.png)
 
-![Konfirmasi pesanan dengan kurs acuan, total rupiah, lokasi pengambilan, dan data pemesan](public\images\Konfirmasi Pesanan.png)
+![Konfirmasi pesanan dengan kurs acuan, total rupiah, lokasi pengambilan, dan data pemesan](public/images/Konfirmasi Pesanan.png)
 
-![Halaman pesanan berhasil dikirim beserta informasi pengambilan di kantor](public\images\Pesanan Berhasil.png)
+![Halaman pesanan berhasil dikirim beserta informasi pengambilan di kantor](public/images/Pesanan Berhasil.png)
 
 ### Panel admin
 
-![Panel admin dengan fitur unggah file Excel kurs](public\images\Upload Data Kurs.png)
+![Panel admin dengan fitur unggah file Excel kurs](public/images/Upload Data Kurs.png)
 
-![Ringkasan jumlah pesanan serta filter status, pencarian, jenis valas, mata uang, dan tanggal](public\images\Data Pemesanan.png)
+![Ringkasan jumlah pesanan serta filter status, pencarian, jenis valas, mata uang, dan tanggal](public/images/Data Pemesanan.png)
 
-![Daftar pesanan valas dengan status pengambilan, konfirmasi diambil, lihat detail, dan cetak bukti](public\images\Data Pemesanan.png)
+![Daftar pesanan valas dengan status pengambilan, konfirmasi diambil, lihat detail, dan cetak bukti](public/images/Data Pemesanan.png)
 
 
 ## Pengembang
